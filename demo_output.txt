@@ -1,0 +1,55 @@
+Initial: [EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Search: [EW3: Simei]
+Insert: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW8: Paya Lebar] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Delete: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Replace: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok]
+Move: True
+[EW1: Pasir Ris] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok] <-> [EW2: Tampines] <-> [EW3: Simei]
+Reverse: [EW3: Simei] <-> [EW2: Tampines] <-> [EW5: Bedok] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW1: Pasir Ris]
+Undo move: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok]
+Undo replace: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Same Tanah Merah object: True
+Undo delete: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW8: Paya Lebar] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Undo insert: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Empty history: False
+
+--- Personal Demonstration ---
+Initial: [NS22: Orchard] <-> [EW23: Clementi] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Search: [NS22: Orchard]
+Distinct Orchard objects: True
+Insert at head: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [EW23: Clementi] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Delete Clementi: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Deleted node detached: True
+Replace HarbourFront: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [NS22: Orchard] <-> [EW22: Dover] <-> [DT1: Bukit Panjang]
+Replacement preserves identity: True
+Updated line: East-West
+Invalid movement: False
+Route unchanged: True
+Move prefix to tail: True
+[NS22: Orchard] <-> [EW22: Dover] <-> [DT1: Bukit Panjang] <-> [EW24: Jurong East] <-> [NS22: Orchard]
+Reverse: [NS22: Orchard] <-> [EW24: Jurong East] <-> [DT1: Bukit Panjang] <-> [EW22: Dover] <-> [NS22: Orchard]
+Undo move: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [NS22: Orchard] <-> [EW22: Dover] <-> [DT1: Bukit Panjang]
+Undo replace: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Original line restored: North East
+Undo delete: True
+[EW24: Jurong East] <-> [NS22: Orchard] <-> [EW23: Clementi] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Same Clementi object: True
+Undo insert: True
+[NS22: Orchard] <-> [EW23: Clementi] <-> [NS22: Orchard] <-> [NE1: HarbourFront] <-> [DT1: Bukit Panjang]
+Forward route restored: True
+Reverse route restored: True
+Length restored: True
+Inserted node detached: True
+Empty history: False

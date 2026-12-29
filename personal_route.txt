@@ -1,0 +1,6 @@
+# Personal MRT service route
+NS22
+EW23
+NS22
+NE1
+DT1

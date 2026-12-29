@@ -1,0 +1,21 @@
+Initial: [EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Search: [EW3: Simei]
+Insert: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW8: Paya Lebar] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Delete: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Replace: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok]
+Move: True
+[EW1: Pasir Ris] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok] <-> [EW2: Tampines] <-> [EW3: Simei]
+Reverse: [EW3: Simei] <-> [EW2: Tampines] <-> [EW5: Bedok] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW1: Pasir Ris]
+Undo move: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW22: Dover] <-> [EW3: Simei] <-> [EW5: Bedok]
+Undo replace: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Same Tanah Merah object: True
+Undo delete: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW8: Paya Lebar] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Undo insert: True
+[EW1: Pasir Ris] <-> [EW2: Tampines] <-> [EW3: Simei] <-> [EW4: Tanah Merah] <-> [EW3: Simei] <-> [EW5: Bedok]
+Empty history: False
